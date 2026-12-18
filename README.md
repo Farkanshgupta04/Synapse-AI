@@ -139,7 +139,6 @@ Base: `http://localhost:3000/api/v1`
 
 - Check `ERRORS_AND_CAUSES.md` for common failures and resolutions.
 - Verify `MONGO_URL`, `JWT_PASSWORD`, and Gemini/Google credentials are set for local and production environments.
-- If file uploads fail, ensure `backend/uploads/` exists and is writable.
 
 ---
 
